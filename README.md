@@ -1,3 +1,4 @@
+<img width="1028" height="662" alt="Screenshot 2026-07-10 190533" src="https://github.com/user-attachments/assets/39e1f093-41a0-4e5c-bb31-0e3f464ae9f8" />
 
 ![Uploading Screenshot 2026-07-10 190259.png…]()
 # mobile_uas_rendistevanhalawa_2303311327
